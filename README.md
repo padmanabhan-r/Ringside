@@ -5,14 +5,13 @@
 # Ringside
 
 [![Watch the demo](https://img.shields.io/badge/Watch_the_demo-2%3A59-c8281c?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/poULqu-DhgI)
-[![Live demo](https://img.shields.io/badge/Live_demo-ringside--4bup.onrender.com-1557c0?style=for-the-badge&logo=render&logoColor=white)](https://ringside-4bup.onrender.com)
-[![Call Mike's Plumbing](https://img.shields.io/badge/Try_it-call_in_the_browser-1f8a3b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ringside-4bup.onrender.com/call)
-[![Mike's dashboard](https://img.shields.io/badge/Open-Mike's_dashboard-0b3a8a?style=for-the-badge&logo=googlehome&logoColor=white)](https://ringside-4bup.onrender.com/dashboard)
+[![Run it yourself](https://img.shields.io/badge/Run_it-yourself-1557c0?style=for-the-badge&logo=gnubash&logoColor=white)](#run-it-yourself)
+[![How PayPal is used](https://img.shields.io/badge/How_it_uses-PayPal-0b3a8a?style=for-the-badge&logo=paypal&logoColor=white)](sponsors/paypal.md)
 
 [![Event](https://img.shields.io/badge/event-PayPal_AI_Hackathon-003087?style=flat-square&labelColor=0f1b2d)](https://paypalaihackathon.devpost.com)
 [![Theme](https://img.shields.io/badge/theme-agentic_commerce_for_services-1557c0?style=flat-square&labelColor=0f1b2d)](#how-its-different)
 [![Deadline](https://img.shields.io/badge/deadline-Nov_12_2026_12%3A00_PST-1557c0?style=flat-square&labelColor=0f1b2d)](https://paypalaihackathon.devpost.com/details/dates)
-[![Status](https://img.shields.io/badge/status-submitted_·_live_demo-1f8a3b?style=flat-square&labelColor=0f1b2d)](#status-and-limits)
+[![Status](https://img.shields.io/badge/status-submitted-1f8a3b?style=flat-square&labelColor=0f1b2d)](#status-and-limits)
 [![PayPal](https://img.shields.io/badge/PayPal-sandbox_only-1f8a3b?style=flat-square&labelColor=0f1b2d)](#status-and-limits)
 [![Licence](https://img.shields.io/badge/licence-MIT-465264?style=flat-square&labelColor=0f1b2d)](LICENSE)
 
@@ -96,13 +95,13 @@ runs on the PayPal sandbox.
 
 <img src="assets/screens/landing.jpg" width="100%" alt="Ringside's landing page in two columns: on the left the headline 'Your phone, answered. Your job, paid.', 'Ringside is call-to-cash for small service businesses: it turns a phone call into a paid job', the trades it serves, how it differs from AI phone agents that stop at the booking, and the demo business, Mike's Plumbing; on the right two doors: call Mike's Plumbing as a customer, or open the owner's dashboard; across the bottom, the call, the hold, the charge and the change order on one job">
 
-**For the judges:** open the [live demo](https://ringside-4bup.onrender.com) and try Ringside as the demo business's
-customer: call Mike's Plumbing in the browser or on **[+1 (989) 534-9779](tel:+19895349779)**, then approve the hold with
-PayPal's sandbox test card `4032 0304 2122 9932` (expiry 05/27, CVC 379; no PayPal account needed). Then open the
-owner's dashboard to add charges and finish the job. No mic? **Book without calling** on the call page runs the same quote and PayPal hold from a short form, and a recorded call shows the conversation.
-Browser bookings show on the dashboard in the browser you booked from; phone bookings show for everyone for three days,
-or use **Find my booking** with the job code the agent reads out. The demo, the phone line and the sandbox logins stay
-live and free until the winners are announced (Dec 21, 2026).
+**See it work:** the [demo video](https://youtu.be/poULqu-DhgI) (2:59) follows one job from the phone call to the paid receipt.
+The public demo ran while the PayPal AI Hackathon was being judged; to try Ringside now, [run your own copy](#run-it-yourself).
+Call the business in the browser, then approve the hold with PayPal's sandbox test card `4032 0304 2122 9932` (expiry 05/27,
+CVC 379; no PayPal account needed), and open the owner's dashboard to add charges and finish the job. No mic? **Book without
+calling** on the call page runs the same quote and PayPal hold from a short form, and a recorded call shows the conversation.
+Browser bookings show on the dashboard in the browser you booked from; phone bookings show for everyone for three days, or use
+**Find my booking** with the job code the agent reads out.
 
 ## The problem
 
@@ -277,7 +276,7 @@ page, with screenshots from the live app and the sponsors' dashboards: **[PayPal
 | Demo sessions | A cookie per visitor; Postgres 18; a job state machine | Each visitor sees their own jobs, every phone booking from the last three days (there is one shared phone line), and labelled sample jobs that can't be charged ([`src/lib/dashboard.ts`](src/lib/dashboard.ts), [`src/lib/job-state.ts`](src/lib/job-state.ts), [`db/migrations/`](db/migrations/001_init.sql)) |
 | App | Next.js 16 (App Router), React 19, TypeScript 5.9, Figtree, lucide-react | Landing page, call page, customer page, Mike's app ([`src/app/`](src/app/page.tsx)) |
 | Hosting | Render web service, Render Postgres and a Render workflow from one Blueprint | Always on; migrations run before every deploy ([`render.yaml`](render.yaml), [`scripts/migrate.mjs`](scripts/migrate.mjs)) |
-| Monitor | GitHub Actions on a schedule | Every 30 minutes: the database, PayPal's sandbox credentials, the voice agent and the main pages; once a day a real sandbox booking through Book without calling ([`scripts/monitor/live-check.mjs`](scripts/monitor/live-check.mjs), [`.github/workflows/monitor.yml`](.github/workflows/monitor.yml)) |
+| Monitor | GitHub Actions on a schedule | For a deployed copy, every 30 minutes: the database, PayPal's sandbox credentials, the voice agent and the main pages; once a day a real sandbox booking through Book without calling ([`scripts/monitor/live-check.mjs`](scripts/monitor/live-check.mjs), [`.github/workflows/monitor.yml`](.github/workflows/monitor.yml)) |
 | Checks | Vitest, ESLint, GitHub Actions with a Postgres 18 service | 169 tests, including the PayPal client and the parser against recorded real responses ([`test/`](test/paypal.test.ts)) |
 
 PayPal runs in the sandbox only: the server refuses to start unless `PAYPAL_ENV=sandbox`.
@@ -359,7 +358,7 @@ business on one sandbox merchant.
   Platform app, the next step.
 - **Billing:** the subscription through PayPal's Subscriptions API.
 - **Onboarding:** sign-up, Connect with PayPal, a price book from a template or an AI import, and call forwarding.
-- **A pilot with local trades** once judging is over; the public demo stays up until the winners are announced.
+- **A pilot with local trades.**
 
 ## Repository
 
@@ -375,7 +374,7 @@ business on one sandbox merchant.
 | [`scripts/agent/`](scripts/agent/configure.mjs) | The voice agent's tools, prompt, model and time limit, applied through the ElevenLabs API |
 | [`scripts/paypal/`](scripts/paypal/create-webhook.mjs) | Creates the PayPal webhook |
 | [`scripts/gates/`](scripts/gates/setup-voice.mjs) | Phone line setup and checks |
-| [`scripts/monitor/`](scripts/monitor/live-check.mjs) | The live demo check the scheduled monitor runs |
+| [`scripts/monitor/`](scripts/monitor/live-check.mjs) | The check the scheduled monitor runs against a deployed copy |
 | [`scripts/capture.mjs`](scripts/capture.mjs) | Full-page screenshots at real device widths |
 | [`test/`](test/paypal.test.ts) | Unit tests, with recorded real responses in `test/fixtures/` |
 | [`render.yaml`](render.yaml) | The Render Blueprint: web service, database and workflow |
