@@ -34,7 +34,7 @@ if (mode === "create") {
   const body = {
     tracking_id: trackingId,
     partner_config_override: {
-      return_url: "https://ringside-4bup.onrender.com/",
+      return_url: "https://example.com/",
       return_url_description: "Back to Ringside",
     },
     operations: [

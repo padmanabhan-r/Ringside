@@ -30,10 +30,10 @@ describe("caller email", () => {
       problem: "Dripping kitchen tap",
       holdCents: 25000,
       rangeText: "$125.00 to $250.00",
-      link: "https://ringside-4bup.onrender.com/j/MP-7153",
+      link: "https://ringside.example/j/MP-7153",
     });
     expect(subject).toContain("$250.00");
-    expect(text).toContain("https://ringside-4bup.onrender.com/j/MP-7153");
+    expect(text).toContain("https://ringside.example/j/MP-7153");
     expect(html).toContain("Approve with PayPal");
     expect(html).not.toContain("<script");
   });

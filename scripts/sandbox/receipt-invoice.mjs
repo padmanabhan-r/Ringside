@@ -36,7 +36,7 @@ const note = (text) => {
 const BUSINESS = {
   business_name: "Mike's Plumbing",
   address: { address_line_1: "1200 Court St", admin_area_2: "Saginaw", admin_area_1: "MI", postal_code: "48602", country_code: "US" },
-  website: "ringside-4bup.onrender.com",
+  website: "example.com",
 };
 
 function invoiceBody(number, email) {

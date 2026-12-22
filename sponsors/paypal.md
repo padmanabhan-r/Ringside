@@ -158,8 +158,10 @@ relies on it.
 
 ## Try it
 
-- **Call in the browser**: [ringside-4bup.onrender.com/call](https://ringside-4bup.onrender.com/call). Ask for a
+[Run your own copy](../README.md#run-it-yourself), then:
+
+- **Call in the browser** at `/call`. Ask for a
   plumbing job, then approve the hold with PayPal's sandbox test card `4032 0304 2122 9932` (expiry 05/27, CVC 379;
-  no PayPal account needed). Or phone **[+1 (989) 534-9779](tel:+19895349779)**.
-- **Mike's dashboard**: [ringside-4bup.onrender.com/dashboard](https://ringside-4bup.onrender.com/dashboard), where
+  no PayPal account needed).
+- **Mike's dashboard** at `/dashboard`, where
   you can add extra work, finish the job and see the capture, release and receipt.

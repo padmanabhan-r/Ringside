@@ -8,7 +8,7 @@ still have to approve, and what the phone line cost. It is one **AG Studio 3.0**
 AG Charts 14.2 underneath), themed to look like the rest of Ringside, with two custom widgets and an **"Ask your books"**
 agent built on the **Studio Agent Framework**.
 
-Open it live: **[ringside-4bup.onrender.com/dashboard/books](https://ringside-4bup.onrender.com/dashboard/books)**
+See it in the **[demo video](https://youtu.be/poULqu-DhgI)**, or [run your own copy](../README.md#run-it-yourself) and open `/dashboard/books`.
 
 <img src="../assets/sponsors/aggrid-books.jpg" width="100%" alt="Mike's Books: Ringside's blue sidebar beside an AG Studio dashboard: four figure tiles (charged $1,565.00 over 6 jobs, held $999.00 over 3 jobs, waiting $225.00 on 1 item, 13 calls costing $3.93), a stacked column chart of money this week by day, a payment timeline for job MP-4177, the week's jobs grid, and the Ask your books panel answering 'Who still owes me?'">
 

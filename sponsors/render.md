@@ -50,7 +50,7 @@ databases:
 
 The web service redeploys on every push to `main`, with migrations applied before the new version takes traffic:
 
-<img src="../assets/sponsors/render-web-service.jpg" width="100%" alt="Render dashboard, the ringside web service: Blueprint managed, live at ringside-4bup.onrender.com on commit 1833f39, with a list of auto-deploys, one per commit, each two to four minutes">
+<img src="../assets/sponsors/render-web-service.jpg" width="100%" alt="Render dashboard, the ringside web service: Blueprint managed, live on commit 1833f39, with a list of auto-deploys, one per commit, each two to four minutes">
 
 ## 2. Render Workflows: the close-out
 

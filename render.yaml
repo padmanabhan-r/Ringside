@@ -21,7 +21,7 @@ services:
           name: ringside-db
           property: connectionString # private-network URL
       - key: APP_BASE_URL
-        value: https://ringside-4bup.onrender.com
+        value: https://your-app.onrender.com # your deployed address
       - key: PAYPAL_CLIENT_ID
         sync: false
       - key: PAYPAL_CLIENT_SECRET
@@ -64,7 +64,7 @@ services:
           name: ringside-db
           property: connectionString
       - key: APP_BASE_URL
-        value: https://ringside-4bup.onrender.com
+        value: https://your-app.onrender.com # your deployed address
       - key: PAYPAL_CLIENT_ID
         fromService:
           type: web

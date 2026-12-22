@@ -5,7 +5,7 @@
 - **What it does:** call-to-cash for small service businesses (it turns a phone call into a paid job): answers a phone or browser call, quotes from the business's price book, holds the money with a PayPal authorization, gets the customer's approval for extra work found on site as a second payment, and captures the real cost when the owner says the job is done
 - **Problem:** A small service business has no single flow from a customer's call to its cash: booking is a back-and-forth, most tools stop at "booked", and payment is either taken in full up front or chased after the job, with extra work argued at the door
 - **Status:** submitted (Devpost, 2026-11-11; tags `submission-1` and `submission-2`)
-- **Live app:** https://ringside-4bup.onrender.com
+- **Live app:** ran on Render through the hackathon's judging, until 2026-12-22; run your own copy from the README
 - **Demo:** https://youtu.be/poULqu-DhgI (2:59, public)
 - **Repo:** https://github.com/padmanabhan-r/Ringside (public, MIT)
 - **Stack:** TypeScript, Next.js 16.4.5 (App Router), React 19.3.1, Postgres 18 (`postgres` 3.4.9, plain SQL migrations), AG Studio 3.0.0, Node 24, Vitest 5

@@ -10,7 +10,7 @@ const figtree = Figtree({ subsets: ["latin"], weight: ["400", "500", "600", "700
 const DESCRIPTION = "Call-to-cash for small service businesses (plumbers, electricians, HVAC techs, carpenters, handymen, cleaners): Ringside turns a phone call into a paid job, holding the money with PayPal.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ringside-4bup.onrender.com"),
+  metadataBase: new URL(process.env.APP_BASE_URL || "http://localhost:3000"),
   title: "Ringside",
   description: DESCRIPTION,
   // The preview image is src/app/opengraph-image.png, rendered from assets/src/og.html.

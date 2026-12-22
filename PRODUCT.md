@@ -112,7 +112,7 @@ payment before the work is done. A PayPal invoice, marked paid, is the customer'
 
 - Real sandbox runs: authorize ~1.8–2.0 s, capture ~1.5–2.6 s; over-capture capped at 115% of the hold; a replayed
   capture with the same request ID returns the original capture.
-- Live deploy: https://ringside-4bup.onrender.com.
+- Demo: https://youtu.be/poULqu-DhgI. The public deploy ran through the hackathon's judging.
 - No users, testimonials, customer counts or market statistics exist. Do not invent them; a missed-call or
   disputed-extras statistic needs a sourced number before it is used.
 

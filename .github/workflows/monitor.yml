@@ -21,4 +21,6 @@ jobs:
         with:
           node-version: 24
       - name: Check the live demo
+        env:
+          SITE_URL: ${{ vars.SITE_URL }} # the deployed copy to check
         run: node scripts/monitor/live-check.mjs ${{ (github.event.schedule == '15 6 * * *' || inputs.book) && '--book' || '' }}

@@ -4,7 +4,7 @@
 // With --book: one real booking through "Book without calling" (a sandbox PayPal order, free), then its customer page.
 // Run: node scripts/monitor/live-check.mjs [https://site] [--book]. Needs no keys.
 const args = process.argv.slice(2);
-const SITE = (args.find((a) => a.startsWith("http")) ?? "https://ringside-4bup.onrender.com").replace(/\/$/, "");
+const SITE = (args.find((a) => a.startsWith("http")) ?? (process.env.SITE_URL || "http://localhost:3000")).replace(/\/$/, "");
 const book = args.includes("--book");
 const failures = [];
 const ok = (label, pass, detail = "") => {
