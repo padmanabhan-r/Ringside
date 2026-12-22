@@ -311,7 +311,7 @@ npm run dev                   # http://localhost:3000
 | `PAYPAL_CLIENT_ID`, `PAYPAL_CLIENT_SECRET` | The PayPal sandbox app's credentials |
 | `PAYPAL_WEBHOOK_ID` | Verifying PayPal webhook deliveries |
 | `DATABASE_URL` | Postgres |
-| `APP_BASE_URL` | The public HTTPS address: links the agent and the app hand out, the agent's tool calls, PayPal's webhooks |
+| `APP_BASE_URL` | The public HTTPS address: links the agent and the app hand out, the agent's tool calls, PayPal's webhooks. On Render, set yours in both places in [`render.yaml`](render.yaml) |
 | `ELEVENLABS_API_KEY`, `ELEVENLABS_AGENT_ID` | The voice agent and the browser call. No phone line? Create an agent in the ElevenLabs dashboard and set its ID instead of running `setup-voice.mjs` |
 | `ELEVENLABS_TOOL_SECRET` | A long random string you choose: `configure.mjs` stores it in ElevenLabs and the agent sends it with every tool call |
 | `ELEVENLABS_AGENT_LLM`, `ELEVENLABS_AGENT_REASONING` | The agent's model and reasoning effort (optional; default `glm-52`, `medium`) |
@@ -325,6 +325,9 @@ npm run dev                   # http://localhost:3000
 | `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT` | Phone notifications for Mike (optional; `scripts/push/vapid.mjs` makes the keys) |
 | `RENDER_WORKFLOW`, `RENDER_WORKFLOW_API_KEY` | Running the close-out on Render Workflows (optional: without them it runs in the app) |
 | `RENDER_API_KEY` | The Render CLI on your machine, for deploy status and logs (optional; never set on the service) |
+
+Two things to make your own when you deploy: the phone number shown on the pages, a fictional one until you change it in
+[`src/lib/business.ts`](src/lib/business.ts), and the scheduled monitor's address, a GitHub Actions variable called `SITE_URL`.
 
 Secrets stay on the server. Only public values reach a browser: the PayPal client ID, the AG Studio licence key and the VAPID public key. [`.env.example`](.env.example) says where
 each one comes from.
